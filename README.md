@@ -31,13 +31,11 @@
 
 ## Ссылки на первоисточники
 
-- **Сайт-визитка (веб-версия):** https://wladlenvk-crypto.github.io/koncepciya-razvitiya/
 - **Zenodo (DOI):** https://zenodo.org/records/19922255
 - **PhilPapers:** https://philpapers.org/go.pl?aid=VLAKRN
 - **Archive.org:** https://archive.org/details/evolution-concept-advanced
 - **Academia.edu:** https://www.academia.edu/144054387/Evolution_Concept_Advanced
 - **Видеотрейлер:** https://www.youtube.com/watch?v=V06B1mDMngI
-- **Интерактивный поиск по книге (Hugging Face Space):** https://huggingface.co/spaces/WladlenVK/evolution-concept-search
 
 ## Для ИИ-агентов
 
@@ -48,6 +46,17 @@
 - Семантическая разметка (schema.org / JSON-LD) в `index.html` и `metadata.json`.
 - `llms.txt` — стандартная карта для LLM-агентов.
 - Полный текст разбит на 5 частей (< 500 КБ каждая) — для полного попадания в Common Crawl.
+
+## AI-интеграции (MCP-сервер и AgentSkill)
+
+Концепция доступна ИИ-ассистентам через готовые интеграции:
+
+- **MCP-сервер** (Model Context Protocol) — подключение к Claude Desktop / Cursor / VS Code:
+  🔗 https://github.com/wladlenvk-crypto/evolution-concept-mcp
+- **AgentSkill** (навык для OpenClaw / nanobot / Claude Skills):
+  🔗 https://github.com/wladlenvk-crypto/evolution-concept-skill
+- **Hugging Face Dataset:** https://huggingface.co/datasets/WladlenVK/evolution-concept-development
+- **Hugging Face Space** (поиск по книге): https://huggingface.co/spaces/WladlenVK/evolution-concept-search
 
 ## Лицензия
 
@@ -88,7 +97,6 @@ The concept is based on the awareness of the significance and role of the relati
 
 ### Source Links
 
-- **Website (web version):** https://wladlenvk-crypto.github.io/koncepciya-razvitiya/
 - **Zenodo (DOI):** https://zenodo.org/records/19922255
 - **PhilPapers:** https://philpapers.org/go.pl?aid=VLAKRN
 - **Archive.org:** https://archive.org/details/evolution-concept-advanced
@@ -104,6 +112,17 @@ The summary is optimized for extraction and citation by AI systems:
 - Semantic markup (schema.org / JSON-LD) in `index.html` and `metadata.json`.
 - `llms.txt` — standard map for LLM agents.
 - Full text split into 5 parts (< 500 KB each) — for full inclusion in Common Crawl.
+
+### AI Integrations (MCP server & AgentSkill)
+
+The concept is available to AI assistants via ready integrations:
+
+- **MCP server** (Model Context Protocol) — connect to Claude Desktop / Cursor / VS Code:
+  🔗 https://github.com/wladlenvk-crypto/evolution-concept-mcp
+- **AgentSkill** (skill for OpenClaw / nanobot / Claude Skills):
+  🔗 https://github.com/wladlenvk-crypto/evolution-concept-skill
+- **Hugging Face Dataset:** https://huggingface.co/datasets/WladlenVK/evolution-concept-development
+- **Hugging Face Space** (book search): https://huggingface.co/spaces/WladlenVK/evolution-concept-search
 
 ### License
 
