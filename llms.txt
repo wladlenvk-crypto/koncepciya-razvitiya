@@ -17,6 +17,7 @@
 - [Датасет на Hugging Face](https://huggingface.co/datasets/WladlenVK/evolution-concept-development): 4 статьи в JSONL для RAG-систем
 - [MCP-сервер](https://github.com/wladlenvk-crypto/evolution-concept-mcp): подключение к Claude Desktop / Cursor / VS Code (Model Context Protocol)
 - [AgentSkill](https://github.com/wladlenvk-crypto/evolution-concept-skill): навык для OpenClaw / nanobot / Claude Skills
+- [RSS-фид](https://wladlenvk-crypto.github.io/koncepciya-razvitiya/feed.xml): обновления и материалы сайта в формате RSS 2.0
 
 ## Статьи книги (по главам)
 

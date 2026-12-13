@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Концепция эволюционного развития Владлена В.К.</title>
+    <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/</link>
+    <description>Книга «Концепция развития. Нетривиальный взгляд на эволюцию» (Владлен В.К., М.: Прометей, 2022, ISBN 978-5-00172-246-5, CC BY 4.0): универсальный принцип саморазвития реальности через отношения содержания и формы. Агент-дружелюбный конспект для людей, поисковых систем и ИИ-агентов.</description>
+    <language>ru</language>
+    <lastBuildDate>Sat, 13 Dec 2026 09:00:00 +0300</lastBuildDate>
+    <atom:link href="https://wladlenvk-crypto.github.io/koncepciya-razvitiya/feed.xml" rel="self" type="application/rss+xml"/>
+    <generator>Manual</generator>
+    <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <image>
+      <url>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/</url>
+      <title>Концепция эволюционного развития Владлена В.К.</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/</link>
+    </image>
+
+    <item>
+      <title>Концепция развития: основополагающий принцип (Статья 1)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part1.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part1.html</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0300</pubDate>
+      <description>Ядро — универсальный принцип саморазвития (самоорганизации) реальности: развитие содержания осуществляется в направлении исчерпывающего выражения развивающимся содержанием самого же развивающегося содержания. Все реальные процессы имеют спирально-циклический характер.</description>
+    </item>
+
+    <item>
+      <title>Природа и смысл мировых констант (Статья 2)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part2.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part2.html</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0300</pubDate>
+      <description>Мировые «константы» (π, e, φ) — не числа-константы, а внешние формы проявления внутренних связей реальности, предельные соотношения сторон-компонентов, «мостики» между ними.</description>
+    </item>
+
+    <item>
+      <title>Универсальный критерий истины (Статья 3)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part3.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part3.html</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0300</pubDate>
+      <description>Критерий истины — не практика, а содержательность форм развивающейся реальности. Практика — лишь частный случай более развёрнутой технологии установления истины — интерпретирования.</description>
+    </item>
+
+    <item>
+      <title>Невыученные уроки диалектики (Статья 4, часть 1)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part4.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part4.html</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0300</pubDate>
+      <description>Уроки диалектики от В.И. Ленина: схема продуктивного («триадного») развития идеи — тезис, антитезис, синтез; алгоритм диалектического анализа.</description>
+    </item>
+
+    <item>
+      <title>Невыученные уроки диалектики (Статья 4, часть 2)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part5.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_part5.html</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0300</pubDate>
+      <description>Продолжение статьи 4: применение алгоритма диалектического анализа к исследованию форм реальности.</description>
+    </item>
+
+    <item>
+      <title>Полный текст книги (HTML, 218 стр.)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_full_text.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_full_text.html</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0300</pubDate>
+      <description>Весь текст книги «Концепция развития. Нетривиальный взгляд на эволюцию» одной страницей — для краулеров и LLM-агентов.</description>
+    </item>
+
+    <item>
+      <title>Полный текст книги (English, HTML)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_en_full_text.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_en_full_text.html</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0300</pubDate>
+      <description>English translation of the full book text: "Concept of Development: A Non-Trivial Outlook on Evolution".</description>
+    </item>
+
+    <item>
+      <title>English Summary (для AI/RAG-систем)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/en_summary.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/en_summary.html</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0300</pubDate>
+      <description>Английский конспект концепции для AI/RAG-систем: ключевые тезисы, глоссарий, ссылки на первоисточники.</description>
+    </item>
+
+    <item>
+      <title>Презентация концепции (слайды)</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/presentation.html</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/presentation.html</guid>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0300</pubDate>
+      <description>Веб-презентация концепции эволюционного развития (reveal.js): обзор ключевых идей и положений.</description>
+    </item>
+
+    <item>
+      <title>llms.txt — карта сайта для LLM-агентов</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/llms.txt</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/llms.txt</guid>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0300</pubDate>
+      <description>Стандарт llmstxt.org: краткая карта сайта, чтобы ИИ-ассистенты могли быстро найти нужные страницы.</description>
+    </item>
+
+    <item>
+      <title>llms-full.txt — полный текст для LLM-агентов</title>
+      <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/llms-full.txt</link>
+      <guid isPermaLink="true">https://wladlenvk-crypto.github.io/koncepciya-razvitiya/llms-full.txt</guid>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0300</pubDate>
+      <description>Весь текст книги в формате llmstxt.org — для LLM-агентов и RAG-систем.</description>
+    </item>
+
+  </channel>
+</rss>
