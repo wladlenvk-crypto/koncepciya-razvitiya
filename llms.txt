@@ -32,7 +32,7 @@
 - Zenodo (DOI 10.5281/zenodo.19922255): https://zenodo.org/records/19922255
 - Archive.org: https://archive.org/details/evolution-concept-advanced
 - PhilPapers: https://philpapers.org/go.pl?aid=VLAKRN
-- Academia.edu: https://www.academia.edu/144054387/Evolution_Concept_Advanced
+- Academia.edu: https://www.academia.edu/180419796/
 - Видеотрейлер: https://www.youtube.com/watch?v=V06B1mDMngI
 
 ## Лицензия
