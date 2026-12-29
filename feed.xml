@@ -5,7 +5,7 @@
     <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/</link>
     <description>Книга «Концепция развития. Нетривиальный взгляд на эволюцию» (Владлен В.К., М.: Прометей, 2022, ISBN 978-5-00172-246-5, CC BY 4.0): универсальный принцип саморазвития реальности через отношения содержания и формы. Агент-дружелюбный конспект для людей, поисковых систем и ИИ-агентов.</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:30:00 +0300</lastBuildDate>
     <atom:link href="https://wladlenvk-crypto.github.io/koncepciya-razvitiya/feed.xml" rel="self" type="application/rss+xml"/>
     <generator>Manual</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
@@ -14,6 +14,14 @@
       <title>Концепция эволюционного развития Владлена В.К.</title>
       <link>https://wladlenvk-crypto.github.io/koncepciya-razvitiya/</link>
     </image>
+
+    <item>
+      <title>Новые датасеты для дообучения LLM: SFT и Pretrain</title>
+      <link>https://huggingface.co/datasets/WladlenVK/evolution-concept-sft</link>
+      <guid isPermaLink="true">https://huggingface.co/datasets/WladlenVK/evolution-concept-sft</guid>
+      <pubDate>Tue, 29 Dec 2026 10:30:00 +0300</pubDate>
+      <description>Опубликованы два датасета для дообучения LLM по книге «Концепция развития. Нетривиальный взгляд на эволюцию»: SFT (19+19 пар вопрос-ответ RU/EN, формат messages) и Pretrain (380+409 чанков полного текста RU/EN, формат {"text": ...}). Лицензия CC BY 4.0.</description>
+    </item>
 
     <item>
       <title>Концепция развития: основополагающий принцип (Статья 1)</title>
