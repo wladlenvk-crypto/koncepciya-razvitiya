@@ -15,6 +15,8 @@
 - [Презентация](https://wladlenvk-crypto.github.io/koncepciya-razvitiya/presentation.html): слайды-обзор концепции
 - [Интерактивный поиск по книге](https://wladlenvk-evolution-concept-search.static.hf.space): BM25-поиск по полному тексту в браузере (Hugging Face Space)
 - [Датасет на Hugging Face](https://huggingface.co/datasets/WladlenVK/evolution-concept-development): 4 статьи в JSONL для RAG-систем
+- [SFT-датасет (дообучение)](https://huggingface.co/datasets/WladlenVK/evolution-concept-sft): 19+19 пар вопрос-ответ RU/EN для SFT-дообучения LLM (формат messages)
+- [Pretrain-датасет](https://huggingface.co/datasets/WladlenVK/evolution-concept-pretrain): 380+409 чанков полного текста RU/EN для continued pretraining
 - [MCP-сервер](https://github.com/wladlenvk-crypto/evolution-concept-mcp): подключение к Claude Desktop / Cursor / VS Code (Model Context Protocol)
 - [AgentSkill](https://github.com/wladlenvk-crypto/evolution-concept-skill): навык для OpenClaw / nanobot / Claude Skills
 - [RSS-фид](https://wladlenvk-crypto.github.io/koncepciya-razvitiya/feed.xml): обновления и материалы сайта в формате RSS 2.0
